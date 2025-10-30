@@ -85,7 +85,7 @@ public class BankSystem {
                     accounts.add(new BankAccount(num, bal));
                 }
             }
-        } catch (FileNotFoundException e) {
+        } catch (FileNotFoundException ignored) {
         } catch (Exception e) {
             System.out.println("Error loading accounts: " + e.getMessage());
         }
