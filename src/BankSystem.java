@@ -2,7 +2,7 @@ public class BankSystem {
     private int accountNumber;
     private double accountBalance;
 
-    public void Account(int accountNumber, double accountBalance) {
+    public BankSystem(int accountNumber, double accountBalance) {
         this.accountNumber = accountNumber;
         this.accountBalance = accountBalance;
     }
