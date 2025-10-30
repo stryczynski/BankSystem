@@ -1,18 +1,25 @@
-import java.util.ArrayList;
-import java.util.List;
+public class BankAccount {
+    private int accountNumber;
+    private double accountBalance;
 
-class BankAccount {
-    private final List<BankAccount> accounts = new ArrayList<>();
-
-    public void createAccount(int accountNumber, double accountBalance) {
-        accounts.add(new BankAccount(accountNumber, accountBalance));
+    public BankAccount(int accountNumber, double accountBalance) {
+        this.accountNumber = accountNumber;
+        this.accountBalance = accountBalance;
     }
 
-    public void deleteAccount(int index) {
-        if (index >= 0 && index < accounts.size()) {
-            accounts.remove(index);
-        } else {
-            System.out.println("Invalid account index.");
-        }
+    public double getAccountBalance() {
+        return accountBalance;
+    }
+
+    public void setAccountBalance(double accountBalance) {
+        this.accountBalance = accountBalance;
+    }
+
+    public int getAccountNumber() {
+        return accountNumber;
+    }
+
+    public void setAccountNumber(int accountNumber) {
+        this.accountNumber = accountNumber;
     }
 }
